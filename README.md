@@ -2,7 +2,7 @@
 
 Ce dépôt contient le notebook `tp1.ipynb`, où j'ai testé plusieurs fonctionnalités LLM: tokenisation, génération de texte, génération d'image, vision multimodale et analyse de sentiment.
 
-## Ce que j'ai fait dans `tp1.ipynb`
+## Structure du fichier `tp1.ipynb`
 
 1. Chargement de l'environnement avec `python-dotenv`.
 2. Analyse de tokens avec `tiktoken` sur un prompt en français.
